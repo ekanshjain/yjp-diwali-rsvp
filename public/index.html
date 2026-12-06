@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>YJP Diwali Mixer · Chicago · November 6</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <p class="eyebrow">Young Jain Professionals · Chicago</p>
+    <h1>Diwali Mixer</h1>
+    <p class="lead">Friday, November 6 · 7:00–10:00 PM · Chicago</p>
+    <p>Celebrate Diwali with young Jain professionals across Chicago: diyas, sweets, music and a fully vegetarian dinner. Tell us you're coming and what you eat so we can plan the food.</p>
+
+    <form method="post" action="/rsvp" class="card">
+      <label>Full name
+        <input name="name" required maxlength="100" autocomplete="name">
+      </label>
+      <label>Email
+        <input type="email" name="email" required maxlength="200" autocomplete="email">
+      </label>
+      <fieldset>
+        <legend>Dietary needs</legend>
+        <label class="choice"><input type="radio" name="diet" value="Jain" required> Jain (no root vegetables)</label>
+        <label class="choice"><input type="radio" name="diet" value="Vegetarian"> Vegetarian</label>
+        <label class="choice"><input type="radio" name="diet" value="Vegan"> Vegan</label>
+      </fieldset>
+      <button type="submit">RSVP</button>
+    </form>
+
+    <p class="muted">Organizers: <a href="/organizer">sign in</a>.</p>
+  </main>
+</body>
+</html>
